@@ -71,6 +71,15 @@
                 , <&to 0>
                 ;
         };
+	mp: macro_pause {
+	    compatible = "zmk,behavior-macro";
+	    #binding-cells = <0>;
+
+	    bindings
+	        = <&kp PAUSE_BREAK>
+	        , <&to 0>
+ 	       ;
+	};
     };
 
     keymap {
@@ -128,7 +137,7 @@
 &trans        &trans        &trans        &trans        &trans        &md           &md           &md           &md           &md 
 &trans        &trans        &trans        &trans        &trans        &md           &md           &md           &md           &md 
 &trans        &trans        &trans        &trans                                    &md           &md           &md           &md 
-&trans        &kp F2        &kp F3        &kp F4                                    &md           &md           &md           &md 
+&trans        &kp F2        &kp F3        &kp F4                                    &md           &mp           &md           &md 
 &kp F1        &none         &trans        &trans                                    &md           &md           &md           &md 
 &trans        &kp H         &kp G         &kp V         &kp Y         &md           &md           &md           &md           &md 
               &kp B                   			&kp F5        &kp F22            			&md   
