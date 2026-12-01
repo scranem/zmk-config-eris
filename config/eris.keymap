@@ -154,7 +154,7 @@
 &trans        &none         &none         &none                                     &trans        &trans        &trans        &none   
 &to 0         &none         &none         &trans                                    &trans        &trans        &none         &md
 &trans        MO_TOG(2)     &trans        &trans        &to 1         &mg           &to 0         &to 2         &none         &trans   
-              &none                                     &none         &to 1                       		&trans  
+              &none                                     &none         &to 1                     		&trans  
             >;
         };
     };
