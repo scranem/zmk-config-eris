@@ -95,8 +95,8 @@
 &kp LSHIFT    &kp Z         &kp X         &kp C                                     &kp B          &kp N           &kp M             &kp COMMA
 &kp LCTRL     &kp F6        &kp F5        &kp F4                                    &kp C_AC_BACK  &kp PAUSE_BREAK &kp C_AC_FORWARD  &kp DOT
 &kp F21       &none         &kp T         &kp LALT                                  &kp LALT       &kp ENTER       &none             &kp F23
-&kp SPACE     MO_TOG(2)     &kp BSPC      &kp LGUI       MO_TOG(1)     &mg          MO_TOG(4)      MO_TOG(2)       &kp G             &kp BSPC
-              &kp V                                      &kp F11       MO_TOG(1)                                   &kp DEL
+&kp SPACE     MO_TOG(2)     &kp BSPC      &kp LGUI       MO_TOG(1)     MO_TOG(1)    MO_TOG(4)      MO_TOG(2)       &kp G             &kp BSPC
+              &kp V                                      &kp F11       &mg                                         &kp DEL
             >;
         };
 
@@ -111,8 +111,8 @@
 &trans        &kp N7        &kp N8        &kp N9                                    &kp ES_LBKT   &kp ES_RBKT   &kp ES_HASH   &trans
 &trans        &trans        &trans        &trans                                    &trans        &trans        &trans        &trans
 &to 0         &none         &kp ENTER     &trans                                    &trans        &trans        &none         &md
-&trans        MO_TOG(2)     &trans        &trans        &to 0         &mg           MO_TOG(4)     MO_TOG(2)     &none         &trans
-              &kp N0                                    &trans        &to 0                                     &trans
+&trans        MO_TOG(2)     &trans        &trans        &to 0         &to 0         MO_TOG(4)     MO_TOG(2)     &none         &trans
+              &kp N0                                    &trans        &mg                                       &trans
             >;
         };
 
@@ -125,8 +125,8 @@
 &trans        &kp LEFT      &kp DOWN      &kp RIGHT                                 &kp LEFT      &kp DOWN      &kp RIGHT     &none   
 &trans        &trans        &trans        &trans                                    &trans        &trans        &trans        &none   
 &to 0         &none         &kp ENTER     &trans                                    &trans        &trans        &none         &md
-&trans        &to 0         &trans        &trans        &to 1         &mg           MO_TOG(4)     &to 0         &none         &trans   
-              &none                                     &trans        &to 1                     		&trans 
+&trans        &to 0         &trans        &trans        &to 1         &to 1         MO_TOG(4)     &to 0         &none         &trans   
+              &none                                     &trans        &mg                       		&trans 
             >;
         };
 
@@ -139,8 +139,8 @@
 &trans        &trans        &trans        &trans                                    &md           &md           &md           &md 
 &trans        &kp F2        &kp F3        &kp F4                                    &md           &mp           &md           &md 
 &kp F1        &none         &trans        &trans                                    &md           &md           &md           &md 
-&trans        &kp H         &kp G         &kp V         &kp Y         &kp F22       &md           &md           &md           &md 
-              &kp B                   			&kp F5        &md                			&md   
+&trans        &kp H         &kp G         &kp V         &kp Y         &md           &md           &md           &md           &md 
+              &kp B                   			&kp F5        &kp F22            			&md   
             >;
         };
 
@@ -153,8 +153,8 @@
 &trans        &none         &none         &none         		            &kp F9        &kp F10       &kp F11       &kp F12   
 &trans        &none         &none         &none                                     &trans        &trans        &trans        &none   
 &to 0         &none         &none         &trans                                    &trans        &trans        &none         &md
-&trans        MO_TOG(2)     &trans        &trans        &to 1         &mg           &to 0         &to 2         &none         &trans   
-              &none                                     &none         &to 1                     		&trans  
+&trans        MO_TOG(2)     &trans        &trans        &to 1         &to 1         &to 0         &to 2         &none         &trans   
+              &none                                     &none         &mg                       		&trans  
             >;
         };
     };
